@@ -130,6 +130,204 @@ Collaborated with cross-functional teams to deliver high-quality features and im
   ]
 };
 
+
+// export const designerStaticData = {
+//   image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800",
+//   resume: {
+//     url: "https://example.com/resume.pdf",
+//   },
+
+//   fullName: "Sophia Williams",
+//   email: "sophia.williams@example.com",
+//   phone: "+1 415 555 0198",
+//   location: "New York, USA",
+
+//   title: "Senior UI/UX & Product Designer",
+
+//   bio: "I transform complex ideas into simple, beautiful and meaningful digital experiences. Passionate about creating products that people love to use.",
+
+//   about: "I'm Sophia, an independent UI/UX and Product Designer with 6+ years of experience creating digital products.\n\nI believe great design is not just about aesthetics. It's about understanding people, solving real problems and creating experiences that feel effortless.\n\nFrom early research and wireframes to polished interfaces and interactive prototypes, I enjoy every stage of the design process.",
+
+//   specialization: [
+//     "UI Design",
+//     "UX Research",
+//     "Product Design",
+//     "Mobile App Design",
+//     "Web Design",
+//     "Design Systems",
+//     "Prototyping",
+//   ],
+
+//   skills: [
+//     "Wireframing",
+//     "User Research",
+//     "Interaction Design",
+//     "Visual Design",
+//     "Usability Testing",
+//     "Responsive Design",
+//     "Design Thinking",
+//   ],
+
+//   designTools: [
+//     "Figma",
+//     "Adobe Photoshop",
+//     "Adobe Illustrator",
+//     "Adobe XD",
+//     "Framer",
+//     "Webflow",
+//     "Miro",
+//     "Notion",
+//   ],
+
+//   linkedin: "https://linkedin.com",
+//   behance: "https://behance.net",
+//   dribbble: "https://dribbble.com",
+//   figma: "https://figma.com",
+//   website: "https://example.com",
+
+//   projects: [
+//     {
+//       title: "Finora Banking Experience",
+//       category: "Mobile App",
+//       year: "2026",
+//       role: "Lead Product Designer",
+//       client: "Finora",
+//       description: "A modern digital banking experience designed to make personal finance simple, transparent and accessible.",
+//       problem: "Traditional banking apps have complicated navigation and make it difficult for users to understand their spending habits.",
+//       solution: "Created a simplified banking experience with intuitive navigation, financial insights and personalized dashboards.",
+//       process: "User research, competitor analysis, user journeys, wireframes, high-fidelity UI, prototyping and usability testing.",
+//       tools: ["Figma", "FigJam", "Illustrator"],
+//       image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=1200",
+//       figmaLink: "https://figma.com",
+//       live: "https://example.com",
+//       behanceLink: "https://behance.net",
+//     },
+//     {
+//       title: "Nexa E-commerce Platform",
+//       category: "Website Design",
+//       year: "2025",
+//       role: "UI/UX Designer",
+//       client: "Nexa Studio",
+//       description: "An elegant online shopping platform focused on product discovery and a seamless checkout experience.",
+//       problem: "Users struggled to discover products and complete purchases because of cluttered layouts.",
+//       solution: "Designed a clean product discovery experience with smart filters, simplified navigation and an improved checkout.",
+//       process: "Research, information architecture, wireframes, visual exploration, responsive design and prototyping.",
+//       tools: ["Figma", "Photoshop", "Miro"],
+//       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200",
+//       figmaLink: "https://figma.com",
+//       live: "https://example.com",
+//       behanceLink: "https://behance.net",
+//     },
+//     {
+//       title: "Wellness Mobile App",
+//       category: "UI Design",
+//       year: "2025",
+//       role: "Product Designer",
+//       client: "Wellness Co.",
+//       description: "A wellness application that helps people build healthier routines through personalized experiences.",
+//       problem: "Users found it difficult to maintain consistency with their daily wellness goals.",
+//       solution: "Designed personalized progress dashboards, daily reminders and simple activity tracking.",
+//       process: "User interviews, journey mapping, wireframing, UI design and interactive prototyping.",
+//       tools: ["Figma", "After Effects"],
+//       image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9?w=1200",
+//       figmaLink: "https://figma.com",
+//       live: "https://example.com",
+//       behanceLink: "https://behance.net",
+//     },
+//     {
+//       title: "Creative Agency Dashboard",
+//       category: "Dashboard",
+//       year: "2024",
+//       role: "UI Designer",
+//       client: "Creative Labs",
+//       description: "A powerful dashboard concept for creative teams to organize projects and monitor performance.",
+//       problem: "Creative teams needed a central place to manage tasks and track project progress.",
+//       solution: "Designed a minimal dashboard with clear data visualization and collaborative project management.",
+//       process: "Discovery, user flows, wireframes, design system and interactive prototypes.",
+//       tools: ["Figma", "Illustrator"],
+//       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200",
+//       figmaLink: "https://figma.com",
+//       live: "https://example.com",
+//       behanceLink: "https://behance.net",
+//     },
+//   ],
+
+//   experience: [
+//     {
+//       company: "PixelCraft Studio",
+//       role: "Senior UI/UX Designer",
+//       jobType: "Full-time",
+//       startDate: "2024-01-01",
+//       endDate: "",
+//       current: true,
+//       description: "Leading product design initiatives and building scalable design systems.\nCollaborating with developers and product managers to deliver high-quality digital experiences.",
+//       skills: ["Figma", "Product Design", "Prototyping"],
+//     },
+//     {
+//       company: "Creative Minds Agency",
+//       role: "UI/UX Designer",
+//       jobType: "Full-time",
+//       startDate: "2021-06-01",
+//       endDate: "2023-12-01",
+//       current: false,
+//       description: "Designed websites and mobile applications for clients across different industries.\nConducted usability testing and improved user journeys.",
+//       skills: ["Wireframing", "UI Design", "UX Research"],
+//     },
+//   ],
+
+//   education: [
+//     {
+//       degree: "Master of Design (M.Des)",
+//       institution: "Parsons School of Design",
+//       startDate: "2019-08-01",
+//       endDate: "2021-05-01",
+//       description: "Specialization in Interaction and Digital Product Design.",
+//     },
+//     {
+//       degree: "Bachelor of Fine Arts",
+//       institution: "School of Visual Arts",
+//       startDate: "2015-08-01",
+//       endDate: "2019-05-01",
+//       description: "Focus on Visual Communication and Graphic Design.",
+//     },
+//   ],
+
+//   certificates: [
+//     {
+//       title: "Google UX Design Professional Certificate",
+//       issuer: "Google",
+//       issueDate: "2023-05-01",
+//       credentialUrl: "https://coursera.org",
+//       image: "",
+//     },
+//     {
+//       title: "Advanced UI/UX Design",
+//       issuer: "Interaction Design Foundation",
+//       issueDate: "2024-03-01",
+//       credentialUrl: "https://example.com",
+//       image: "",
+//     },
+//   ],
+
+//   testimonials: [
+//     {
+//       name: "James Anderson",
+//       position: "Product Manager",
+//       company: "Finora",
+//       message: "Sophia has an incredible ability to turn complicated product requirements into intuitive user experiences. Her attention to detail and creative thinking made a huge difference to our product.",
+//       image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300",
+//     },
+//     {
+//       name: "Emily Johnson",
+//       position: "Creative Director",
+//       company: "PixelCraft Studio",
+//       message: "Working with Sophia was an amazing experience. She combines beautiful visual design with a deep understanding of user behavior.",
+//       image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=300",
+//     },
+//   ],
+// };
+
+
 export default function TemplatePreview() {
   const { checkPortfolioAccess } = usePortfolioGuard();
   const params = useParams();

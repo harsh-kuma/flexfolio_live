@@ -1,4 +1,4 @@
-import { developerMinimalSchema, developerSchema } from "./schemas";
+import { designerSchema, developerMinimalSchema, developerSchema } from "./schemas";
 export const templates = {
   "developer": {
     schema: developerSchema,
@@ -13,7 +13,7 @@ export const templates = {
       linkedin: "",
       title: "",
       bio: "",
-      about:"",
+      about: "",
       skills: [],
       projects: [],
       experience: [],
@@ -34,10 +34,38 @@ export const templates = {
       linkedin: "",
       title: "",
       bio: "",
-      about:"",
+      about: "",
       skills: [],
       projects: [],
       experience: [],
+    },
+  },
+
+  "designer": {
+    schema: designerSchema,
+    defaultData: {
+      image: null,
+      resume: null,
+      fullName: "",
+      email: "",
+      phone: "",
+      location: "",
+      title: "",
+      bio: "",
+      about: "",
+      specialization: [],
+      skills: [],
+      designTools: [],
+      linkedin: "",
+      behance: "",
+      dribbble: "",
+      figma: "",
+      website: "",
+      projects: [],
+      experience: [],
+      education: [],
+      certificates: [],
+      testimonials: [],
     },
   },
 };

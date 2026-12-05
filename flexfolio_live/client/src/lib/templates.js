@@ -1,3 +1,4 @@
+// import DesignerTemplate1 from "@/templates/designerTemplate1";
 import Template1 from "@/templates/template1";
 import Template2 from "@/templates/template2";
 import Template3 from "@/templates/template3";
@@ -63,4 +64,11 @@ export const templates = {
     id: "template8",
     component: Template8,
   },
+  // "designer~template1": {
+  //   name: "Creative Designer Portfolio",
+  //   image: "https://res.cloudinary.com/dr38wac7n/image/upload/v1778401266/Screenshot_2026-05-18_141750_zxwn6e",
+  //   category: "designer",
+  //   id: "template1",
+  //   component: DesignerTemplate1,
+  // },
 };
