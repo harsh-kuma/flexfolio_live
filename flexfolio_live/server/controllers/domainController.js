@@ -295,15 +295,25 @@ exports.deleteDomain = async (req, res) => {
     }
 
     const wasVerified = portfolio.domainVerified;
-    portfolio.customDomain = null;
-    portfolio.pendingDomain = null;
-    portfolio.domainVerificationToken = null;
-    portfolio.domainVerified = false;
-    portfolio.domainConnectedAt = null;
-    portfolio.domainVerificationError = null;
-    portfolio.vercelVerification = [];
-
-    await portfolio.save();
+    await Portfolio.updateOne(
+      {
+        _id: portfolio._id,
+        user: req.user.id,
+      },
+      {
+        $unset: {
+          customDomain: 1,
+        },
+        $set: {
+          pendingDomain: null,
+          domainVerificationToken: null,
+          domainVerified: false,
+          domainConnectedAt: null,
+          domainVerificationError: null,
+          vercelVerification: [],
+        },
+      }
+    );
 
     if (wasVerified) {
       await User.findByIdAndUpdate(
